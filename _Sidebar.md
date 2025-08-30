@@ -19,7 +19,7 @@
 
 ---
 
-<details open>
+<details close>
   <summary><strong>Contents</strong></summary>
 
   - [Overview](#overview)
