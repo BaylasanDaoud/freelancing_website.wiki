@@ -1,5 +1,3 @@
----
-
 **Documentation generated:** 2025-09-04  
 **Edit this page:** [Click here](https://github.com/your-repo/wiki/Page-Name/_edit) | **View page history:** [Click here](https://github.com/your-repo/wiki/Page-Name/_history)  
 
