@@ -1,4 +1,5 @@
-The following sequence diagram illustrates how a client request is processed through the proxy layer, authenticated by the Auth Service, routed, transformed, and ultimately returned to the client. It highlights the interaction between all major components, including the Proxy Controller, Proxy Service, Auth Service, Router, Object Service, and external API client.
+The following sequence diagram illustrates how a client request is processed through the proxy layer, authenticated by the Auth Service, routed, transformed, and ultimately returned to the client.<br/>
+It highlights the interaction between all major components, including the Proxy Controller, Proxy Service, Auth Service, Router, Object Service, and external API client.
 
 ```mermaid
 
