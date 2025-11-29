@@ -39,7 +39,7 @@ sequenceDiagram
         ProxyController-->> Client: 6. 400 response
     else Credentials valid
     AuthService-->>ProxyService: 4. token
-end
+
     ProxyService->>Router: 5. Route string + token
     Router->>ObjectService: 6. Request
 
@@ -59,5 +59,5 @@ end
     ProxyService-->>ProxyController: 11. Response
     ProxyController-->>Client: 12. 200 response
 end
-
+end
 ```
